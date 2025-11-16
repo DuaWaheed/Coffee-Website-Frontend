@@ -1,0 +1,325 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+#cont1 {
+    width: 100%;
+    min-height: 80vh;
+    background-size: cover;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(https://neurosciencenews.com/files/2023/06/coffee-brain-caffeine-neuroscincces.jpg);
+}
+
+#dua li {
+    float: right;
+    list-style-type: none;
+    padding-top: 30px;
+    position: relative;
+
+}
+
+#dua li a {
+    text-decoration: none;
+    margin: 10px;
+    color: rgb(35, 54, 54);
+    font-size: 20px;
+}
+
+#dua li a:hover {
+    color: rgb(201, 148, 78);
+    transition: 0.5s;
+}
+
+#head h1 {
+    color: white;
+    padding-left: 50px;
+    font-size: 25px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+}
+
+hr {
+
+    color: white;
+}
+
+#main {
+    margin-top: 200px;
+    position: relative;
+}
+
+#intro h3 {
+    font-family: "Pacifico", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 25px;
+    color: rgb(201, 148, 78);
+}
+
+#intro h1 {
+    font-family: "Assistant", serif;
+    font-size: 40px;
+    color: white;
+    line-height: 20px;
+}
+#intro p{
+    color: rgb(231, 220, 220);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+}
+.butt #but1{
+    background-color: rgb(201, 148, 78);
+    color: black;
+    padding-left: 21px;
+    padding-right: 21px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    border: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.5s;
+    margin: 10px;
+}
+.butt #but2{
+    background-color: transparent;
+    color: white;
+    padding-left: 21px;
+    padding-right: 21px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    border: 1px solid white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.5s;
+    
+}
+.butt #but1:hover{
+    background-color: transparent;
+    border: 1px solid  rgb(201, 148, 78) ;
+    color: rgb(201, 148, 78) ;
+}
+.butt #but2:hover{
+    background-color:  rgb(201, 148, 78);
+    color: black;
+    border: none;
+}
+#tele{
+    display: flex;
+    background-color: black;
+    height: 120px;
+    padding: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   
+}
+
+#img img{
+    margin-left: 30px;
+    margin: 10px;
+}
+#phone h3{
+    color: white;
+}
+#phone p{
+    color: rgb(163, 154, 154);
+}
+#story{
+    display: flex;
+    background-color: black;
+}
+#shop img{
+   margin: 15px;
+}
+#our h1{
+    font-family: "Pacifico", serif;
+    color: rgb(201, 148, 78) ;
+    line-height: 10px;
+    font-size: 40px;
+}
+#our p{
+    color: rgb(163, 154, 154);
+    line-height: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#our{
+    width: 40%;
+}
+#icon{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    background-color: rgb(201, 148, 78) ;
+    padding-top: 50px;
+    padding-bottom: 50px;
+   
+}
+#first{
+    margin: 5px;
+}
+#second{
+    margin: 5px;
+}
+#third{
+    margin: 5px;
+}
+
+#gall{
+    font-family: "Pacifico", serif;
+    color: rgb(201, 148, 78) ;
+    line-height: 10px;
+    font-size: 40px;
+    
+}
+#cont2{
+    width: 100%;
+    min-height: 1000vh;
+    background-color: black;
+}
+#dis{
+    font-family: "Pacifico", serif;
+    color: rgb(201, 148, 78) ;
+    line-height: 10px;
+    font-size: 40px;
+}
+#menu{
+    color: white;
+
+}
+#card{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    
+}
+#cards{
+    height: fit-content;
+    width: 300px;
+    
+    margin: 1%;
+    text-align: center;
+    padding: 13px;
+    overflow: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#cards img{
+    object-fit: cover;
+    width: 100%;
+}
+#cards h2{
+    font-family: "Pacifico", serif;
+    color: rgb(201, 148, 78) ;
+    line-height: 10px;
+    font-size: 40px;
+}
+#cards p{
+    color: rgb(163, 154, 154);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+    
+}
+#cards button{
+background-color: transparent;
+    color: white;
+    padding-left: 18px;
+    padding-right: 18px;
+    padding-top: 13px;
+    padding-bottom:13px;
+    border: 1px solid white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+#cards button:hover{
+    background-color:  rgb(201, 148, 78);
+    color: black;
+    border: none;
+}
+#caffee{
+    display: flex;
+    height: 400px;
+    object-fit: cover;
+   
+}
+.blog{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    }
+
+#blogs{
+    width: 250px;
+    height: fit-content;
+   padding: 50px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 13px;
+    margin: 5%;
+    border: #fff solid 1px;
+    
+    }
+
+#blogs img{
+    object-fit: cover;
+    border-radius: 100px;
+    }
+
+#blogs h2{
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top:5px ;
+    color:white ;
+    }
+#blogs p{
+    color: rgb(163, 154, 154);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: bold;
+  font-size: 15px;
+}
+#contact{
+    
+    display: flex;
+    
+}
+#con{
+    line-height: 25px;
+    margin-left: 70px;
+    padding-top: 80px;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#con h1{
+    font-size: 50px;
+}
+#con button{
+    background-color: rgb(201, 148, 78);
+    color: black;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    border: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.5s;
+    margin: 10px;
+}
+#con button:hover{
+    background-color: transparent;
+    border: 1px solid  rgb(201, 148, 78) ;
+    color: burlywood ;
+}
+#con button:active{
+    opacity: 0.7;
+}
